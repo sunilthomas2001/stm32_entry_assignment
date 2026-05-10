@@ -1,0 +1,7 @@
+"./Src/Gpio_toggle.o"
+"./Src/main.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32f401retx.o"
+"./drivers/src/stm32f4016_spi_driver.o"
+"./drivers/src/stm32f4016xx_GPIO_Driver.o"

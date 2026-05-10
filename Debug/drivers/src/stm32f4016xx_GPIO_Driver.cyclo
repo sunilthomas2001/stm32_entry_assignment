@@ -1,0 +1,7 @@
+../drivers/src/stm32f4016xx_GPIO_Driver.c:12:6:GPIO_PeriClockControl	14
+../drivers/src/stm32f4016xx_GPIO_Driver.c:72:8:GPIO_Init	3
+../drivers/src/stm32f4016xx_GPIO_Driver.c:117:15:GPIO_ReadFromInputPIN	1
+../drivers/src/stm32f4016xx_GPIO_Driver.c:124:16:GPIO_ReadFromInputPort	1
+../drivers/src/stm32f4016xx_GPIO_Driver.c:131:12:GPIO_WriteToOutPutPin	2
+../drivers/src/stm32f4016xx_GPIO_Driver.c:144:12:GPIO_WriteToOutPutPort	1
+../drivers/src/stm32f4016xx_GPIO_Driver.c:149:12:GPIO_ToggleOutPutPin	1
